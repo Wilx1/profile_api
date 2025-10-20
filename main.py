@@ -35,7 +35,7 @@ def my_profile():
             "stack": "Python/Django"
         }
     data ['timestamp'] = current_time
-    data ['cat_fact'] = cat_fact
+    data ['fact'] = cat_fact
     json_data = json.dumps(data, indent=2, ensure_ascii=False)
     return Response(json_data, mimetype="application/json")
 
