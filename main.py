@@ -12,7 +12,7 @@ def home():
     }
 @app.route('/me')
 def my_profile():
-    current_time = datetime.now(timezone.utc).isoformat(timespec='milliseconds') + 'Z'
+    current_time = datetime.now(timezone.utc).isoformat(timespec='milliseconds').replace('+00:00', 'Z')
     cat_fact, cat_fact_error = None, None
 
     try:
